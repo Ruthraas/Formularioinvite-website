@@ -1,0 +1,52 @@
+@import url(fields/index.css);
+form {
+  margin-top: 3rem;
+}
+fieldset {
+  border: none;
+  display: grid;
+  gap: 1.5rem;
+}
+
+legend {
+  font: var(--title-sm);
+  color: var(--text-heading);
+  margin-bottom: 1.5rem;
+}
+
+fieldset + fieldset {
+  margin-top: 3rem;
+}
+.subtitle {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 1.5rem;
+}
+
+.subtitle img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.subtitle legend {
+  margin: 0;
+  font: var(--title-sm);
+  color: var(--text-heading);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font: var(--label-text);
+  color: var(--text-body);
+}
+.footer .action-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+.footer .action-wrapper .btn-primary {
+  min-width: 11rem;
+}

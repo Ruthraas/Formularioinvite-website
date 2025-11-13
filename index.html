@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <!-- Meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Link tags-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles/index.css">
+  
+  <!-- Title tag-->
+  <title>Formulário de Convite</title>
+</head>
+
+<body>
+  <div id="app">
+    <aside>
+      <div class="aside-container">
+        <header>
+          <img src="src/assets/Logo.svg" alt="Festvite" width="48" height="48" />
+          <h2 class="logo">Festvite</h2>
+          <p>Crie um convite digital para o seu evento</p>
+        </header>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-container">
+        <div class="header">
+          <h1>Crie seu convite</h1>
+        </div>
+
+        <form method="post" enctype="multipart/form-data">
+          <fieldset class="event-info">
+            <div class="subtitle">
+              <img src="src/assets/icons/calendar.svg" alt="Ícone calendário">
+              <legend>Sobre o evento</legend>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="eventname">Título</label>
+              <input type="text" id="eventname" name="eventname" placeholder="Nome do evento">
+            </div>
+
+            <div class="flex">
+              <div class="input-wrapper flex-1">
+                <label for="initial-date">Início</label>
+                <input type="datetime-local" id="initial-date" name="initial-date" lang="pt-br">
+              </div>
+              <div class="input-wrapper flex-1">
+                <label for="final-date">Fim</label>
+                <input type="datetime-local" id="final-date" name="final-date" lang="pt-br">
+              </div>
+            </div>
+
+            <div class="flex">
+              <div class="flex-1">
+                <label for="type-presencial">Tipo</label>
+                <div class="radio-wrapper">
+                  <div class="radio-inner tipo">
+                    <div class="radio-image1" aria-hidden="true"></div>
+                    <input type="radio" id="type-presencial" name="type" value="presencial">
+                    <label for="type-presencial">Presencial</label>
+                  </div>
+
+                  <div class="radio-inner tipo">
+                    <div class="radio-image2" aria-hidden="true"></div>
+                    <input type="radio" id="type-online" name="type" value="online">
+                    <label for="type-online">Online</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex-1">
+                <div class="input-wrapper">
+                  <label for="address">Local</label>
+                  <input type="text" id="address" name="address" placeholder="Endereço ou link do evento">
+                </div>
+              </div>
+            </div>
+
+            <div class="textarea-wrapper">
+              <label for="description">Descrição</label>
+              <textarea id="description" name="description" cols="30" rows="5" placeholder="Escreva os detalhes do evento"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset id="personalization" class="template-card">
+            <div class="subtitle">
+              <img src="../assets/icons/paintbrush-vertical.svg" alt="Ícone pincel">
+              <legend>Personalização</legend>
+            </div>
+
+            <div id="main-color">
+              <label for="color">Cor principal</label>
+              <div class="radio-wrapper">
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-blue" name="color" value="blue">
+                  <div class="circle-inner blue-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-navy" name="color" value="navy">
+                  <div class="circle-inner navy-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-purple" name="color" value="purple">
+                  <div class="circle-inner purple-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-fuchsia" name="color" value="fuchsia">
+                  <div class="circle-inner fuchsia-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-pink" name="color" value="pink">
+                  <div class="circle-inner pink-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-red" name="color" value="red">
+                  <div class="circle-inner red-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-orange" name="color" value="orange">
+                  <div class="circle-inner orange-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-yellow" name="color" value="yellow">
+                  <div class="circle-inner yellow-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-lime" name="color" value="lime">
+                  <div class="circle-inner lime-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-green" name="color" value="green">
+                  <div class="circle-inner green-color"></div>
+                </div>
+                <div class="radio-inner-color">
+                  <input type="radio" id="color-cyan" name="color" value="cyan">
+                  <div class="circle-inner cyan-color"></div>
+                </div>
+              </div>
+            </div>
+
+            <div id="main-theme">
+              <label for="theme">Tema do evento</label>
+              <div class="radio-wrapper-box">
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image.png" alt="Tema: Aniversário">
+                  <input type="radio" id="theme-birthday" name="theme" value="birthday" checked>
+                  <label for="theme-birthday">Aniversário</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-1.png" alt="Tema: Infantil">
+                  <input type="radio" id="theme-kids" name="theme" value="kids">
+                  <label for="theme-kids">Infantil</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-2.png" alt="Tema: Formatura">
+                  <input type="radio" id="theme-graduation" name="theme" value="graduation">
+                  <label for="theme-graduation">Formatura</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-3.png" alt="Tema: Casamento">
+                  <input type="radio" id="theme-wedding" name="theme" value="wedding">
+                  <label for="theme-wedding">Casamento</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-4.png" alt="Tema: Chá de bebê">
+                  <input type="radio" id="theme-babyshower" name="theme" value="babyshower">
+                  <label for="theme-babyshower">Chá de bebê</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-5.png" alt="Tema: Chá de panela">
+                  <input type="radio" id="theme-bridalshower" name="theme" value="bridalshower">
+                  <label for="theme-bridalshower">Chá de panela</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-6.png" alt="Tema: Carnaval">
+                  <input type="radio" id="theme-carnival" name="theme" value="carnival">
+                  <label for="theme-carnival">Carnaval</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-7.png" alt="Tema: Páscoa">
+                  <input type="radio" id="theme-easter" name="theme" value="easter">
+                  <label for="theme-easter">Páscoa</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-8.png" alt="Tema: São João">
+                  <input type="radio" id="theme-festa-junina" name="theme" value="festa-junina">
+                  <label for="theme-festa-junina">São João</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-9.png" alt="Tema: Halloween">
+                  <input type="radio" id="theme-halloween" name="theme" value="halloween">
+                  <label for="theme-halloween">Halloween</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-10.png" alt="Tema: Natal">
+                  <input type="radio" id="theme-christmas" name="theme" value="christmas">
+                  <label for="theme-christmas">Natal</label>
+                </div>
+                <div class="radio-inner">
+                  <img src="src/assets/image/Image-11.png" alt="Tema: Outro">
+                  <input type="radio" id="theme-other" name="theme" value="other">
+                  <label for="theme-other">Outro</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="input-wrapper flex" id="others">
+              <div id="style">
+                <label for="switch">Estilo</label>
+                <label class="toggle">
+                  <input type="checkbox" id="switch" name="switch">
+                  <span class="slider" aria-hidden="true"></span>
+                  <span class="label" aria-hidden="true"></span>
+                </label>
+              </div>
+
+              <div class="cover-photo">
+                <div class="droped">
+                  <label for="upload">Foto de capa</label>
+                  <div class="file-wrapper">
+                    <label for="upload">
+                      <img src="src/assets/icons/upload.svg" alt="Selecionar arquivo" width="16" height="16">
+                      Selecionar
+                      <input type="file" id="upload" name="upload" accept="image/*">
+                    </label>
+                    <span id="file-name">Nenhum arquivo selecionado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="contact">
+              <div class="subtitle">
+                <img src="src/assets/icons/contact.svg" alt="Ícone contato">
+                <legend>Dados para Contato</legend>
+              </div>
+
+              <div class="input-wrapper">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="name" placeholder="Nome completo" required>
+                <div class="erro-menseger" aria-live="polite">
+                  <img src="src/assets/icons/error.svg" alt="Erro" width="16" height="16">
+                  <span>Campo obrigatório</span>
+                </div>
+              </div>
+
+              <div class="flex pd-top">
+                <div class="input-wrapper flex-1">
+                  <label for="email">E-mail</label>
+                  <input type="email" id="email" name="email" placeholder="exemplo@dominio.com">
+                </div>
+                <div class="input-wrapper flex-1">
+                  <label for="phone">Telefone</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(99) 99999-9999">
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <div id="line"></div>
+
+          <fieldset class="footer">
+            <div class="checkbox-wrapper">
+              <label class="custom-checkbox">
+                <input type="checkbox" id="terms" name="terms" required>
+                <span class="checkmark" aria-hidden="true"></span>
+                Li e concordo com os <strong>Termos e Condições</strong> e com a <strong>Política de Privacidade</strong>.
+              </label>
+
+              <label class="custom-checkbox">
+                <input type="checkbox" id="send-email" name="send-email">
+                <span class="checkmark" aria-hidden="true"></span>
+                Aceito receber atualizações e promoções por e-mail.
+              </label>
+
+              <label class="custom-checkbox">
+                <input type="checkbox" id="send-sms" name="send-sms">
+                <span class="checkmark" aria-hidden="true"></span>
+                Aceito receber atualizações e promoções por SMS.
+              </label>
+            </div>
+
+            <div class="action-wrapper">
+              <button class="btn-primary" type="submit">
+                <img src="src/assets/icons/ticket.svg" alt="Gerar convite" width="16" height="16">
+                Gerar Convite
+              </button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </main>
+  </div>
+
+</body>
+
+</html>

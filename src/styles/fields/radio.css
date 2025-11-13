@@ -1,0 +1,204 @@
+.flex {
+  display: flex;
+  gap: 1rem;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.radio-wrapper-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: .75rem;
+  & .radio-inner {
+    & img {
+      width: 100%;
+      padding: 0.25rem;
+      padding-bottom: 0;
+    }
+    & label{      
+      text-align: center;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+  }
+
+}
+
+.radio-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--input-base);
+
+  appearance: none;
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 0.0625rem solid var(--input-stroke);
+  padding: 0.75rem 1rem;
+
+  font: var(--body-md);
+  color: var(--text-heading);
+}
+.radio-inner {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  border: 0.0625rem solid var(--input-stroke);
+  border-radius: 0.75rem;
+  width: 100%;
+  cursor: pointer;  
+
+  position: relative;
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  label {
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    cursor: pointer;
+  }
+
+
+  .radio-image1 {
+    background-image: url(../../assets/icons/building-2.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &:hover,
+  &:focus-within {
+    border: 0.0625rem solid var(--input-stroke);
+  }
+  &:has(:checked) {
+    & .radio-image1 {
+      background-image: url(../../../assets/icons/building-hover.svg);
+    }
+  }
+  .radio-image2 {
+    background-image: url(../../assets/icons/video.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+  }
+
+  &:hover,
+  &:focus-within {
+    background-color: var(--input-base);
+    color: var(--text-heading);
+  }
+  &:has(:checked) {
+    border: 0.125rem solid var(--border-brand-light);
+    & .radio-image2 {
+      background-image: url(../../../assets/icons/video-hover.svg);
+      color: var(--text-heading);
+    }
+  }
+}
+.tipo {
+  border: none;
+  padding: 0;
+  gap: 0;
+}
+
+#main-color {
+  .radio-wrapper {
+    padding: 0;
+    background-color: unset;
+    border: unset;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    .radio-inner-color {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--shape-button);
+      border-radius: 50%;
+      height: 2.5rem;
+      width: 2.5rem;
+      position: relative;
+      outline: 0.125rem solid var(--shape-button);
+      input[type="radio"] {
+        all: unset;
+        border-radius: 50%;
+        position: absolute;
+        inset: 0;
+        &:checked {
+          border-radius: 3.125rem;
+          outline: 0.125rem solid var(--border-brand-light);
+          border: 0.375rem solid var(--shape-hover);
+        }
+        &:hover {
+          border: 0.375rem solid var(--shape-hover);
+          border-radius: 50%;
+        }
+      }
+      .circle-inner {
+        height: 1.75rem;
+        width: 1.75rem;
+        border-radius: 50%;
+        &.blue-color { background-color: var(--border-brand-light); }
+        &.navy-color { background-color: var(--color-accent-navy); }
+        &.purple-color { background-color: var(--color-accent-purple); }
+        &.fuchsia-color { background-color: var(--color-accent-fuchsia); }
+        &.pink-color { background-color: var(--color-accent-pink); }
+        &.red-color { background-color: var(--color-feedback-danger); }
+        &.orange-color { background-color: var(--color-accent-orange); }
+        &.yellow-color { background-color: var(--color-accent-yellow); }
+        &.lime-color { background-color: var(--color-accent-lime); }
+        &.green-color { background-color: var(--color-accent-green); }
+        &.cyan-color { background-color: var(--color-accent-cyan); }
+      }
+    }
+  }
+}
+
+.radio-wrapper-box .radio-inner img { width: 100%; padding: 0.25rem; padding-bottom: 0; }
+.radio-wrapper-box .radio-inner label { text-align: center; margin-top: 0.5rem; margin-bottom: 0.5rem; }
+.radio-inner input,
+.radio-inner input:focus,
+.radio-inner input:hover { all: unset; position: absolute; inset: 0; }
+.radio-inner:hover,
+.radio-inner:focus-within { border: 0.0625rem solid var(--input-stroke); }
+  .radio-inner:has(:checked) .radio-image1 { background-image: url(../../assets/icons/building-hover.svg); }
+.radio-inner:hover,
+.radio-inner:focus-within { background-color: var(--input-base); color: var(--text-heading); }
+.radio-inner:has(:checked) { border: 0.125rem solid var(--border-brand-light); }
+  .radio-inner:has(:checked) .radio-image2 { background-image: url(../../assets/icons/video-hover.svg); }
+.tipo { padding: 0; }
+.switch .dark-orlight { background: var(--input-stroke); }
+.radio-wrapper-box .radio-inner label { margin-top: 6px; margin-bottom: 6px; }
+.radio-inner { background-color: var(--input-base); transition: border-color .2s ease, background-color .2s ease; }
+.radio-inner:hover,
+.radio-inner:focus-within { outline: 0.125rem solid var(--border-brand-light); outline-offset: 0.125rem; }
+.segmented { display: flex; gap: .5rem; }
+.segment { display: flex; align-items: center; justify-content: center; padding: .5rem .75rem; border: 0.0625rem solid var(--input-stroke); border-radius: .5rem; background-color: var(--input-base); cursor: pointer; transition: background-color .2s ease, border-color .2s ease; font: 600 0.875rem/1.362 var(--font-family-text); color: var(--text-heading); }
+.segment:hover,
+.segment:focus-within { background-color: var(--shape-hover); border-color: var(--border-brand-light); }
+.segment:has(:checked),
+.segment.active { background-color: var(--shape-button); border-color: var(--border-brand-light); }
+#main-color .radio-wrapper { padding: 0; background-color: unset; border: unset; display: flex; align-items: center; gap: 0.75rem; }
+#main-color .radio-inner-color { display: flex; align-items: center; justify-content: center; background-color: var(--shape-button); border-radius: 50%; height: 2.5rem; width: 2.5rem; position: relative; outline: 0.125rem solid var(--shape-button); transition: border-color .2s ease; }
+#main-color .radio-inner-color:hover { border: 0.25rem solid var(--shape-hover); }
+#main-color .radio-inner-color:has(input[type="radio"]:checked) { outline: 0.125rem solid var(--border-brand-light); border: 0.25rem solid var(--shape-hover); }
+.radio-wrapper-box { gap: 12px; }
+.radio-wrapper-box .radio-inner label { margin-top: 4px; margin-bottom: 4px; }
+.radio-wrapper-box .radio-inner label { font: 600 0.875rem/1.362 var(--font-family-text); color: var(--text-heading); }
+#main-color .radio-inner-color input[type="radio"] { all: unset; position: absolute; inset: 0; }
+#main-color .radio-inner-color .circle-inner { height: 1.75rem; width: 1.75rem; border-radius: 50%; }

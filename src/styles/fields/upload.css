@@ -1,0 +1,49 @@
+#others .cover-photo .file-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.file-wrapper label {
+  display: inline-flex;
+  border-radius: 0.5rem;
+  background: var(--shape-button);
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  width: 7.5rem;
+  height: 2.5rem;
+  gap: 0.5rem;
+  color: var(--text-heading);
+  cursor: pointer;
+  margin-bottom: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.file-wrapper label:hover,
+.file-wrapper label:focus {
+  background-color: var(--shape-hover);
+}
+
+.file-wrapper label input {
+  position: absolute;
+  margin: 0;
+  width: 7.5rem;
+  height: 2.5rem;
+  opacity: 0;
+  inset: 0;
+}
+.file-wrapper.is-filled {
+  color: var(--text-heading);
+}
+.file-wrapper.is-error label {
+  border: 0.0625rem solid var(--danger);
+}
+.file-wrapper .error-message {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--danger);
+  font: var(--text-sm);
+}

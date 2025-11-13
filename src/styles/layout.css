@@ -1,0 +1,54 @@
+#app {
+  display: grid;
+  grid-template-columns: 32.79% 67.21%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+aside {
+  padding: 2rem;
+
+  background-image: url(../assets/Background.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  margin-top: 1.25rem;
+  margin-left: auto;
+  max-width: 35rem;
+
+}
+
+aside img {
+  width: 2.8125rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+}
+
+aside h2 {
+  font: var(--logo);
+  color: var(--color-accent-pink);
+  padding-bottom: 1rem;
+}
+
+aside p {
+  font: var(--body-md);
+  color: var(--text-body);
+}
+
+main {
+  overflow: auto;
+  padding: 5rem 8.125rem;
+  background-color: var(--shape-body);
+  border: 1.25rem solid var(--shape-background);
+  margin-right: auto;  
+}
+
+#line {
+  height: 0.109375rem;
+  background-color: var(--input-stroke);
+  margin: 5rem 0;
+}
+
+.pd-top {
+  padding: 1.5rem 0;
+}
